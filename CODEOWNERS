@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @clover-eric
+/src/backend/database.py @clover-eric
+/src/backend/routers/auth.py @clover-eric
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @clover-eric
